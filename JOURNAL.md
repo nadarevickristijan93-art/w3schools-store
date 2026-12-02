@@ -1,0 +1,48 @@
+# Journal
+
+<!--
+Vorlage für das Journal der Projektarbeit Webtechnologien.
+Kopiere sie im Terminal nach JOURNAL.md: cp JOURNAL_VORLAGE.md JOURNAL.md
+Ersetze in JOURNAL.md die Platzhalter in <spitzen Klammern> und lösche Überschriften, die Ihr nicht braucht.
+Lösche einen Kommentar wie diesen, sobald Du den Abschnitt darunter geschrieben hast.
+Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
+-->
+
+## Ziele
+
+<!-- Jede Person schreibt unter ihren Vornamen 1–2 Sätze: Was will ich in der Projektarbeit lernen oder erreichen? -->
+
+### Kristijan Nadarevic (nadarevickristijan93-art)
+- Ich möchte verstehen, wie Angular Daten über eine REST-API lädt und im Browser anzeigt.
+- Ich möchte üben, wie wir zu dritt mit GitHub am gleichen Projekt arbeiten.
+### <Vorname 2>
+
+### <Vorname 3>
+
+## Konzept
+
+<!-- 1–2 Sätze: Was kann Eure Anwendung am Ende zusätzlich, und mit welchen Entities (z. B. categories, customers)? Die fertigen Use Cases beschreibt Ihr in README.md. -->
+
+## Vorgehen
+
+<!-- 1–2 Sätze: In welcher Reihenfolge baut Ihr die Use Cases, und wer übernimmt welchen? -->
+
+### Wie wir Git einsetzen
+
+<!-- 1–2 Sätze: Wie benennt Ihr Branches, und wer reviewt welchen Pull Request? Ändert sich Euer Vorgehen, ergänzt Ihr den Abschnitt mit Datum und Grund. -->
+
+## Einträge
+
+<!-- Nach jeder Arbeitssitzung ein Eintrag unter Deinem Vornamen, der neueste oben. Habt Ihr zusammen gearbeitet, schreibt eine Person den Eintrag und nennt alle Beteiligten. -->
+
+### Kristijan Nadarevic
+
+**28.11.2026**
+
+- Gemacht: Ich habe den GitHub-Fork erstellt, Leandro eingeladen und den Fork mit meinem Projektordner in Ubuntu verbunden.
+- Gut gelaufen: Der Abgleich mit GitHub hat funktioniert. Die Journalvorlage wurde heruntergeladen.
+- Nicht so gut gelaufen: Ich habe die Journalvorlage zuerst im VS-Code-Fenster der HTML-Übung gesucht. Sie lag im Projektordner `w3schools-store`.
+
+### <Vorname 2>
+
+### <Vorname 3>
