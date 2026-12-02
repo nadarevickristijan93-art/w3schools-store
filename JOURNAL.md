@@ -43,6 +43,12 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 - Gut gelaufen: Der Abgleich mit GitHub hat funktioniert. Die Journalvorlage wurde heruntergeladen.
 - Nicht so gut gelaufen: Ich habe die Journalvorlage zuerst im VS-Code-Fenster der HTML-Übung gesucht. Sie lag im Projektordner `w3schools-store`.
 
+**02.12.2026**
+
+- Gemacht: Ich habe mein Projektjournal ergänzt und auf GitHub hochgeladen.
+- Gut gelaufen: Der Commit war erfolgreich und das Journal ist im gemeinsamen Fork sichtbar.
+- Nicht so gut gelaufen: Beim ersten Upload ist die Anmeldung fehlgeschlagen. Danach hat der Upload funktioniert.
+
 ### <Vorname 2>
 
 ### <Vorname 3>
