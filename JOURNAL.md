@@ -15,7 +15,9 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 ### Kristijan Nadarevic (nadarevickristijan93-art)
 - Ich möchte verstehen, wie Angular Daten über eine REST-API lädt und im Browser anzeigt.
 - Ich möchte üben, wie wir zu dritt mit GitHub am gleichen Projekt arbeiten.
-### <Vorname 2>
+### <Blendi Tahiri>
+- Ich möchte lernen, wie man mit Angular eine Benutzeroberfläche entwickelt und Daten aus einer REST-API einbindet.
+- Ich möchte meine Kenntnisse in GitHub vertiefen, insbesondere das Arbeiten mit Branches und das Zusammenführen von Änderungen im Team.
 
 ### <Vorname 3>
 
