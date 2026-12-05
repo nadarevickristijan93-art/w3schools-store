@@ -52,6 +52,12 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 - Gut gelaufen: Der Commit war erfolgreich und das Journal ist im gemeinsamen Fork sichtbar.
 - Nicht so gut gelaufen: Beim ersten Upload ist die Anmeldung fehlgeschlagen. Danach hat der Upload funktioniert.
 
-### <Vorname 2>
+### Blendi Tahiri
+
+**02.12.2026**
+
+- Gemacht: Ich habe meine persönlichen Lernziele im Projektjournal erfasst und die Änderungen auf GitHub hochgeladen.
+- Gut gelaufen: Meine Änderungen wurden erfolgreich übernommen und sind im gemeinsamen Repository sichtbar.
+- Nicht so gut gelaufen: Der Ablauf mit Commit und Push hat nicht geklappt, hat anschliessend aber funktioniert.
 
 ### <Vorname 3>
