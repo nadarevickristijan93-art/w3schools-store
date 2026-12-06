@@ -1,0 +1,30 @@
+.customer-number {
+  margin: 0;
+  padding-inline-end: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.customer-name {
+  margin: 0.5rem 0 1rem;
+  font-size: 1.375rem;
+  overflow-wrap: anywhere;
+}
+
+.customer-details {
+  margin: 0;
+}
+
+.customer-details dt {
+  font-weight: 600;
+}
+
+.customer-details dd {
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.customer-details dd:last-child {
+  margin-bottom: 0;
+}

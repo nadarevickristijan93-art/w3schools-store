@@ -38,7 +38,7 @@ Zuerst setzen Kristijan und Soner «Kategorien anzeigen» um. Kristijan baut die
 
 ### Wie wir Git einsetzen
 
-<!-- 1–2 Sätze: Wie benennt Ihr Branches, und wer reviewt welchen Pull Request? Ändert sich Euer Vorgehen, ergänzt Ihr den Abschnitt mit Datum und Grund. -->
+Wir erstellen pro Use Case einen Branch `feature/<beschreibung>` aus dem `main` unseres Forks. Der Autor eröffnet einen Pull Request gegen `main`; ein anderes Gruppenmitglied reviewt und mergt ihn, anschliessend holen alle den neuen Stand mit `git pull`.
 
 Wir erstellen für jeden Use Case einen eigenen Branch mit einem Namen wie `feature/kategorien-anzeigen` oder `feature/kategorie-erstellen` und öffnen dafür einen Pull Request. Blendi prüft «Kategorien anzeigen»,
 und Kristijan oder Soner prüft «Kategorie erstellen».
@@ -78,6 +78,12 @@ und Kristijan oder Soner prüft «Kategorie erstellen».
 - Nicht so gut gelaufen: Ich habe die Journalvorlage zuerst im VS-Code-Fenster der HTML-Übung gesucht. Sie lag im Projektordner `w3schools-store`.
   
 ### Blendi Tahiri
+
+**06.12.2026**
+
+- Gemacht: Ich habe Git eingerichtet und das gemeinsame Repository geklont. Den Use Case «Kunden anzeigen» (`GET /customers`) habe ich nach dem Produktbeispiel in das Projekt integriert und im Branch `feature/kunden-anzeigen` committet. Der Beitrag umfasst Datenmodell, Service, Angular-Seite, Navigation, Tests und README-Dokumentation.
+- Gut gelaufen: Die Kundenfelder konnten mit dem Schema der w3schools-Datenbank abgeglichen werden. Die Seite verwendet den vorhandenen API-Proxy und benötigt keine Änderung am Backend. In der separaten Prüfumgebung waren alle 21 automatisierten Tests und der Angular-Build erfolgreich.
+- Nicht so gut gelaufen: Der erste Push war aufgrund einer durch Gruppenrichtlinie blockierten Git-Shell nicht möglich. Anschliessend konnte ich den Branch erfolgreich auf GitHub veröffentlichen. Den Live-GET und die Barrierefreiheitsprüfung in Firefox muss ich in meiner Kurs-VM nachholen.
 
 **02.12.2026**
 
