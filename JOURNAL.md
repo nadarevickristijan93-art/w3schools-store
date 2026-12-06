@@ -20,7 +20,7 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 - Ich möchte lernen, wie man mit Angular eine Benutzeroberfläche entwickelt und Daten aus einer REST-API einbindet.
 - Ich möchte meine Kenntnisse in GitHub vertiefen, insbesondere das Arbeiten mit Branches und das Zusammenführen von Änderungen im Team.
 
-### <Vorname 3>
+### Soner Gözükara 
 
 ## Konzept
 
