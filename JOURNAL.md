@@ -58,9 +58,9 @@ Wir erstellen pro Use Case einen Branch `feature/<beschreibung>` aus dem `main` 
 
 **06.12.2026**
 
-- Gemacht: Ich habe Git eingerichtet und das gemeinsame Repository geklont. Mit KI-Unterstützung habe ich den Use Case «Kunden anzeigen» (`GET /customers`) nach dem Produktbeispiel vorbereitet, inklusive Datenmodell, Service, Angular-Seite, Navigation, Tests und README-Dokumentation.
+- Gemacht: Ich habe Git eingerichtet und das gemeinsame Repository geklont. Den Use Case «Kunden anzeigen» (`GET /customers`) habe ich nach dem Produktbeispiel in das Projekt integriert und im Branch `feature/kunden-anzeigen` committet. Der Beitrag umfasst Datenmodell, Service, Angular-Seite, Navigation, Tests und README-Dokumentation.
 - Gut gelaufen: Die Kundenfelder konnten mit dem Schema der w3schools-Datenbank abgeglichen werden. Die Seite verwendet den vorhandenen API-Proxy und benötigt keine Änderung am Backend. In der separaten Prüfumgebung waren alle 21 automatisierten Tests und der Angular-Build erfolgreich.
-- Nicht so gut gelaufen: Node.js fehlte noch auf meinem Windows-PC; den Live-GET und die Barrierefreiheitsprüfung in Firefox muss ich in meiner Kurs-VM nachholen.
+- Nicht so gut gelaufen: Der erste Push war aufgrund einer durch Gruppenrichtlinie blockierten Git-Shell nicht möglich. Anschliessend konnte ich den Branch erfolgreich auf GitHub veröffentlichen. Den Live-GET und die Barrierefreiheitsprüfung in Firefox muss ich in meiner Kurs-VM nachholen.
 
 **02.12.2026**
 
