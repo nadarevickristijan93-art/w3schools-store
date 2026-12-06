@@ -28,32 +28,55 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 
 <!-- 1–2 Sätze: Was kann Eure Anwendung am Ende zusätzlich, und mit welchen Entities (z. B. categories, customers)? Die fertigen Use Cases beschreibt Ihr in README.md. -->
 
+Wir erweitern w3schools-store um Kategorien, Kunden und Bestellungen. Die Daten laden und speichern wir über die bestehende REST-API.
+
 ## Vorgehen
 
 <!-- 1–2 Sätze: In welcher Reihenfolge baut Ihr die Use Cases, und wer übernimmt welchen? -->
+
+Zuerst setzen Kristijan und Soner «Kategorien anzeigen» um. Kristijan baut die Seite und Navigation, Soner den Service für den Datenabruf. Parallel übernimmt Blendi «Kategorie erstellen».
 
 ### Wie wir Git einsetzen
 
 <!-- 1–2 Sätze: Wie benennt Ihr Branches, und wer reviewt welchen Pull Request? Ändert sich Euer Vorgehen, ergänzt Ihr den Abschnitt mit Datum und Grund. -->
 
+Wir erstellen für jeden Use Case einen eigenen Branch mit einem Namen wie `feature/kategorien-anzeigen` oder `feature/kategorie-erstellen` und öffnen dafür einen Pull Request. Blendi prüft «Kategorien anzeigen»,
+und Kristijan oder Soner prüft «Kategorie erstellen».
+
 ## Einträge
 
-<!-- Nach jeder Arbeitssitzung ein Eintrag unter Deinem Vornamen, der neueste oben. Habt Ihr zusammen gearbeitet, schreibt eine Person den Eintrag und nennt alle Beteiligten. -->
+###  Kristijan Nadarevic
 
-### Kristijan Nadarevic
+**06.12.2026**
+
+**Beteiligt:** Kristijan Nadarevic, Soner Gözükara und Blendi Tahiri
+
+- **Gemacht:** Wir haben zu dritt am Projekt gearbeitet. Gemeinsam haben
+  wir den Kategorienabruf in Firefox geprüft und die nächsten Aufgaben
+  verteilt. Kristijan hat das Datenmodell, die Kategorienseite, die Route
+  und den Menülink erstellt. Soner hat den gemeinsamen Branch in seiner
+  Ubuntu-VM geöffnet und übernimmt den `CategoryService`. Blendi übernimmt
+  die Funktion «Kategorie erstellen» auf einem eigenen Branch.
+- **Gut gelaufen:** Wir konnten die Kategorien als JSON abrufen und die
+  neue Seite über den Menülink öffnen. Kristijan hat die Seite und die
+  Navigation auf `feature/kategorien-anzeigen` gepusht (Commit `15d6233`).
+- **Nicht so gut gelaufen:** Beim Einrichten war bei Soner zuerst der
+  Datenbankordner geöffnet. Das Angular-Projekt hat er danach aus unserem
+  gemeinsamen Fork geklont und in VS Code geöffnet.
+
+
+**02.12.2026**
+
+- Gemacht: Ich habe mein Projektjournal ergänzt und auf GitHub hochgeladen.
+- Gut gelaufen: Der Commit war erfolgreich und das Journal ist im gemeinsamen Fork sichtbar.
+- Nicht so gut gelaufen: Beim ersten Upload ist die Anmeldung fehlgeschlagen. Danach hat der Upload funktioniert.****
 
 **28.11.2026**
 
 - Gemacht: Ich habe den GitHub-Fork erstellt, Leandro eingeladen und den Fork mit meinem Projektordner in Ubuntu verbunden.
 - Gut gelaufen: Der Abgleich mit GitHub hat funktioniert. Die Journalvorlage wurde heruntergeladen.
 - Nicht so gut gelaufen: Ich habe die Journalvorlage zuerst im VS-Code-Fenster der HTML-Übung gesucht. Sie lag im Projektordner `w3schools-store`.
-
-**02.12.2026**
-
-- Gemacht: Ich habe mein Projektjournal ergänzt und auf GitHub hochgeladen.
-- Gut gelaufen: Der Commit war erfolgreich und das Journal ist im gemeinsamen Fork sichtbar.
-- Nicht so gut gelaufen: Beim ersten Upload ist die Anmeldung fehlgeschlagen. Danach hat der Upload funktioniert.
-
+  
 ### Blendi Tahiri
 
 **02.12.2026**
