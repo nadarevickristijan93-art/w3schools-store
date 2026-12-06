@@ -20,7 +20,9 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 - Ich möchte lernen, wie man mit Angular eine Benutzeroberfläche entwickelt und Daten aus einer REST-API einbindet.
 - Ich möchte meine Kenntnisse in GitHub vertiefen, insbesondere das Arbeiten mit Branches und das Zusammenführen von Änderungen im Team.
 
-### Soner Gözükara 
+### Soner Gözükara  (SonerGzk)
+- Ich möchte besser verstehen, wie Angular funktioniert und wie Daten aus einer REST-API auf einer Webseite dargestellt werden.
+- Ich möchte sicherer im Umgang mit GitHub werden und lernen, wie man gemeinsam im Team ein Webprojekt entwickelt.
 
 ## Konzept
 
@@ -60,4 +62,8 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 - Gut gelaufen: Meine Änderungen wurden erfolgreich übernommen und sind im gemeinsamen Repository sichtbar.
 - Nicht so gut gelaufen: Der Ablauf mit Commit und Push hat nicht geklappt, hat anschliessend aber funktioniert.
 
-### <Vorname 3>
+### Soner Gözükara
+
+- Gemacht: Ich habe mich mit dem gemeinsamen Projekt auf GitHub beschäftigt und meine persönlichen Lernziele im Journal formuliert.
+- Gut gelaufen: Ich konnte mich im Projekt zurechtfinden und meine Ziele definieren.
+- Nicht so gut gelaufen: Beim Umgang mit GitHub fehlt mir noch etwas Übung, weshalb ich mich damit weiter beschäftigen möchte.
