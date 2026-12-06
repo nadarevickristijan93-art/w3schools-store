@@ -1,0 +1,37 @@
+<header class="page-header">
+  <h1>Customers</h1>
+  <p class="lead">Customer names, contact persons and addresses from the w3schools database.</p>
+</header>
+
+@if (customers.isLoading()) {
+  <p class="message" role="status">Loading customers…</p>
+} @else if (customers.error()) {
+  <div class="message message-error" role="alert">
+    <h2>The customers could not be loaded</h2>
+    <p>Check that the REST API is running and try again.</p>
+    <button type="button" (click)="customers.reload()">Try again</button>
+  </div>
+} @else if (customers.value()?.length === 0) {
+  <p class="message" role="status">There are no customers in the database yet.</p>
+} @else {
+  <ul class="card-grid" aria-label="Customer list">
+    @for (customer of customers.value(); track customer.CustomerID) {
+      <li class="card">
+        <p class="customer-number">Customer ID: {{ customer.CustomerID }}</p>
+        <h2 class="customer-name">{{ customer.CustomerName || 'Unnamed customer' }}</h2>
+        <dl class="customer-details">
+          <dt>Contact person</dt>
+          <dd>{{ customer.ContactName || 'Not specified' }}</dd>
+          <dt>Address</dt>
+          <dd>{{ customer.Address || 'Not specified' }}</dd>
+          <dt>City</dt>
+          <dd>{{ customer.City || 'Not specified' }}</dd>
+          <dt>Postal code</dt>
+          <dd>{{ customer.PostalCode || 'Not specified' }}</dd>
+          <dt>Country</dt>
+          <dd>{{ customer.Country || 'Not specified' }}</dd>
+        </dl>
+      </li>
+    }
+  </ul>
+}

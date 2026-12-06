@@ -34,7 +34,7 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 
 ### Wie wir Git einsetzen
 
-<!-- 1–2 Sätze: Wie benennt Ihr Branches, und wer reviewt welchen Pull Request? Ändert sich Euer Vorgehen, ergänzt Ihr den Abschnitt mit Datum und Grund. -->
+Wir erstellen pro Use Case einen Branch `feature/<beschreibung>` aus dem `main` unseres Forks. Der Autor eröffnet einen Pull Request gegen `main`; ein anderes Gruppenmitglied reviewt und mergt ihn, anschliessend holen alle den neuen Stand mit `git pull`.
 
 ## Einträge
 
@@ -55,6 +55,12 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 - Nicht so gut gelaufen: Beim ersten Upload ist die Anmeldung fehlgeschlagen. Danach hat der Upload funktioniert.
 
 ### Blendi Tahiri
+
+**06.12.2026**
+
+- Gemacht: Ich habe Git eingerichtet und das gemeinsame Repository geklont. Mit KI-Unterstützung habe ich den Use Case «Kunden anzeigen» (`GET /customers`) nach dem Produktbeispiel vorbereitet, inklusive Datenmodell, Service, Angular-Seite, Navigation, Tests und README-Dokumentation.
+- Gut gelaufen: Die Kundenfelder konnten mit dem Schema der w3schools-Datenbank abgeglichen werden. Die Seite verwendet den vorhandenen API-Proxy und benötigt keine Änderung am Backend. In der separaten Prüfumgebung waren alle 21 automatisierten Tests und der Angular-Build erfolgreich.
+- Nicht so gut gelaufen: Node.js fehlte noch auf meinem Windows-PC; den Live-GET und die Barrierefreiheitsprüfung in Firefox muss ich in meiner Kurs-VM nachholen.
 
 **02.12.2026**
 
