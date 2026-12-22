@@ -1,0 +1,3 @@
+### Alle Kunden anzeigen (GET)
+GET http://localhost:3000/customers
+Accept: application/json
