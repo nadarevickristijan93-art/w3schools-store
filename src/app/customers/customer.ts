@@ -7,3 +7,4 @@ export interface Customer {
   PostalCode: string | null;
   Country: string | null;
 }
+export type NewCustomer = Omit<Customer, 'CustomerID'>;

@@ -1,0 +1,12 @@
+### Testkunden erstellen
+POST http://localhost:3000/customers
+Content-Type: application/json
+
+{
+  "CustomerName": "Feusi Testkunde",
+  "ContactName": "Testkontakt",
+  "Address": "Musterstrasse 10",
+  "City": "Bern",
+  "PostalCode": "3000",
+  "Country": "Switzerland"
+}
