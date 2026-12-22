@@ -79,7 +79,7 @@ und Kristijan oder Soner prüft «Kategorie erstellen».
   
 ### Blendi Tahiri
 
-**22.12.2026""
+**22.12.2026**
 - Pull Request von Kristjan geprüft und gemergt
 
 **06.12.2026**
