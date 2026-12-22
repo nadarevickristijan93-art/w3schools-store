@@ -47,6 +47,14 @@ und Kristijan oder Soner prüft «Kategorie erstellen».
 
 ###  Kristijan Nadarevic
 
+**22.12.2026**
+
+- Ich habe den Abruf über `GET /api/categories` ergänzt und die `CategoryList` mit dem `CategoryService` verbunden.
+- In Firefox habe ich geprüft, dass die Kategorienseite Namen und Beschreibungen aus der REST-API anzeigt.
+- Die Ubuntu-VM hing während der Paketinstallation. Beim zweiten Versuch lief `npm ci` erfolgreich durch.
+- Ich habe Blendis Pull Request #1 «Kunden anzeigen» in den Hauptbranch `main` gemergt.
+**Nicht so gut gelaufen:** Beim Installieren der Angular-Pakete ist meine Ubuntu-VM eingefroren. Ich musste `npm ci` erneut ausführen. Später hing die VM nochmals, wodurch sich der Push meines Codes auf GitHub verzögert hat.
+
 **06.12.2026**
 
 **Beteiligt:** Kristijan Nadarevic, Soner Gözükara und Blendi Tahiri
