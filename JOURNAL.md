@@ -79,6 +79,9 @@ und Kristijan oder Soner prüft «Kategorie erstellen».
   
 ### Blendi Tahiri
 
+**22.12.2026""
+- Pull Request von Kristjan geprüft und gemergt
+
 **06.12.2026**
 
 - Gemacht: Ich habe Git eingerichtet und das gemeinsame Repository geklont. Den Use Case «Kunden anzeigen» (`GET /customers`) habe ich nach dem Produktbeispiel in das Projekt integriert und im Branch `feature/kunden-anzeigen` committet. Der Beitrag umfasst Datenmodell, Service, Angular-Seite, Navigation, Tests und README-Dokumentation.
