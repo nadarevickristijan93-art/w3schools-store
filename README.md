@@ -68,6 +68,14 @@ To open the code, run `code ~/w3schools-store`.
 
 ## Implementierte Use Cases
 
+### Kategorien anzeigen (Kristijan Nadarevic und Soner Gözükara)
+
+- **Funktion:** Die Seite «Kategorien» soll Name und Beschreibung jeder Kategorie anzeigen.
+- **API-Aufruf:** Die Angular-App verwendet `GET /api/categories`. Der Proxy leitet den Aufruf an `GET /categories` auf der REST-API weiter.
+- **Im Browser ausprobieren:** App und REST-API starten und im Menü auf «Kategorien» klicken.
+- **Teststand:** Route und Menülink wurden in Firefox geprüft. Der direkte API-Aufruf liefert Kategorien. Die Anzeige der Daten in Angular prüfen wir nach der Einbindung des `CategoryService`.
+
+
 ### Kunden anzeigen (Blendi Tahiri)
 
 - **Funktion:** Die Seite zeigt alle Kunden der Datenbank mit Kunden-ID, Name, Kontaktperson und Adresse. Ladezustand, leere Liste und Fehler werden separat angezeigt.
