@@ -70,10 +70,10 @@ To open the code, run `code ~/w3schools-store`.
 
 ### Kategorien anzeigen (Kristijan Nadarevic und Soner Gözükara)
 
-- **Funktion:** Die Seite «Kategorien» soll Name und Beschreibung jeder Kategorie anzeigen.
+- **Funktion:** Die Seite «Kategorien» zeigt den Namen und die Beschreibung jeder Kategorie.
 - **API-Aufruf:** Die Angular-App verwendet `GET /api/categories`. Der Proxy leitet den Aufruf an `GET /categories` auf der REST-API weiter.
 - **Im Browser ausprobieren:** App und REST-API starten und im Menü auf «Kategorien» klicken.
-- **Teststand:** Route und Menülink wurden in Firefox geprüft. Der direkte API-Aufruf liefert Kategorien. Die Anzeige der Daten in Angular prüfen wir nach der Einbindung des `CategoryService`.
+- **Teststand:** In Firefox in der Ubuntu-VM geprüft. Die Seite «Kategorien» zeigt die aus der REST-API geladenen Namen und Beschreibungen an.
 
 
 ### Kunden anzeigen (Blendi Tahiri)
