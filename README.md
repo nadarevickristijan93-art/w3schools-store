@@ -84,6 +84,14 @@ To open the code, run `code ~/w3schools-store`.
 - **Tests:** `npm test` prüft den GET-Request sowie Lade-, Daten-, Leer- und Fehlerzustände und das erneute Laden. Bei der automatisierten Prüfung waren alle 21 Tests erfolgreich; `npm run build` war ebenfalls erfolgreich. Die neuen Kundendaten werden ausschliesslich über die bestehende API gelesen.
 - **Barrierefreiheit:** Semantische Überschriften und Listen, benannte Datenfelder, Status-/Fehlermeldungen, gemeinsame Kontrastfarben und eine native Schaltfläche. Die manuelle Prüfung der Seite in Firefox (alle Probleme) und mit der Tastatur in der Kurs-VM ist noch durchzuführen.
 
+### Kunden erstellen (Kristijan Nadarevic)
+
+Über «New customer» lässt sich ein Kunde erfassen. Beim Speichern sendet das Formular `POST /api/customers`. Danach wird die neue Kundennummer angezeigt.
+
+Zum Ausprobieren App und REST-API starten, «New customer» öffnen, einen Namen eingeben und auf «Save customer» klicken. Anschliessend den neuen Eintrag unter «Customers» prüfen.
+
+Der direkte POST-Aufruf wurde mit `requests/create-customer.http` geprüft. Alle 22 Tests mit `npm test` haben bestanden.
+
 ## Why the store calls `/api`
 
 The browser only lets a page read responses from its own origin (`http://localhost:4200`)

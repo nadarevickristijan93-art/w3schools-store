@@ -47,6 +47,12 @@ und Kristijan oder Soner prüft «Kategorie erstellen».
 
 ###  Kristijan Nadarevic
 
+**23.12.2026**
+
+- Ich habe den `CustomerService` um `createCustomer()` erweitert und das Formular «New customer» unter `/customers/new` eingebunden.
+- Beim direkten POST-Test wurde der Testkunde mit der Nummer 2513 gespeichert. Alle 22 Tests mit `npm test` haben bestanden.
+- Angular meldete zuerst Fehler bei `maxlength` in den Eingabefeldern. Ich habe die Längenprüfung in die Formularvalidierung in `customer-form.ts` verschoben.
+
 **06.12.2026**
 
 **Beteiligt:** Kristijan Nadarevic, Soner Gözükara und Blendi Tahiri

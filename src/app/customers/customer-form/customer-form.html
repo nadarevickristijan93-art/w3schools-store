@@ -1,0 +1,63 @@
+<header class="page-header">
+    <h1>New customer</h1>
+  </header>
+  
+  <form class="form" [formRoot]="customerForm">
+    @let name = customerForm.CustomerName();
+    @let showNameError = name.touched() && name.invalid();
+  
+    <div class="form-field">
+      <label for="customer-name">Customer name (required)</label>
+      <input
+        id="customer-name"
+        [formField]="customerForm.CustomerName"
+        [attr.aria-invalid]="showNameError ? 'true' : null"
+        [attr.aria-describedby]="showNameError ? 'customer-name-error' : null"
+      />
+      @if (showNameError) {
+        <p class="field-error" id="customer-name-error">
+          {{ name.errors()[0].message }}
+        </p>
+      }
+    </div>
+  
+    <div class="form-field">
+      <label for="customer-contact">Contact person</label>
+      <input id="customer-contact" [formField]="customerForm.ContactName"/>
+    </div>
+  
+    <div class="form-field">
+      <label for="customer-address">Address</label>
+      <input id="customer-address" [formField]="customerForm.Address"/>
+    </div>
+  
+    <div class="form-field">
+      <label for="customer-city">City</label>
+      <input id="customer-city" [formField]="customerForm.City"/>
+    </div>
+  
+    <div class="form-field">
+      <label for="customer-postal-code">Postal code</label>
+      <input id="customer-postal-code" [formField]="customerForm.PostalCode"/>
+    </div>
+  
+    <div class="form-field">
+      <label for="customer-country">Country</label>
+      <input id="customer-country" [formField]="customerForm.Country"/>
+    </div>
+  
+    <button type="submit" [disabled]="customerForm().submitting()">
+      {{ customerForm().submitting() ? 'Saving…' : 'Save customer' }}
+    </button>
+  </form>
+  
+  @if (savedCustomerId(); as id) {
+    <p class="message message-success" role="status">Customer saved as no. {{ id }}.</p>
+  }
+  
+  @if (saveError(); as error) {
+    <div class="message message-error" role="alert">
+      <h2>The customer could not be saved</h2>
+      <p>{{ error }}</p>
+    </div>
+  }
