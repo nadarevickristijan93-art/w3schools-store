@@ -47,7 +47,7 @@ In a new terminal:
 
 ```bash
 cd ~
-git clone https://github.com/leandrolerena/w3schools-store.git
+git clone https://github.com/nadarevickristijan93-art/w3schools-store.git
 cd ~/w3schools-store
 npm install
 npm start
@@ -65,6 +65,16 @@ To open the code, run `code ~/w3schools-store`.
 | `npm start`     | Runs the store on <http://localhost:4200>    |
 | `npm test`      | Runs all tests once (`*.spec.ts`)            |
 | `npm run build` | Builds the store for production into `dist/` |
+
+## Implementierte Use Cases
+
+### Kunden anzeigen (Blendi Tahiri)
+
+- **Funktion:** Die Seite zeigt alle Kunden der Datenbank mit Kunden-ID, Name, Kontaktperson und Adresse. Ladezustand, leere Liste und Fehler werden separat angezeigt.
+- **HTTP-Methode und Endpoint:** `GET http://localhost:3000/customers`. Das Angular-Frontend sendet `GET /api/customers`; der bestehende Proxy leitet den Request an die REST-API weiter.
+- **Im Browser ausprobieren:** Backend und Frontend gemäss Startanleitung starten. In VS Code `requests/customers.http` öffnen und im REST Client **Send Request** wählen. Erwartet werden HTTP 200 und ein JSON-Array. Danach unter <http://localhost:4200/customers> oder über den Navigationslink **Customers** die Kundenliste anzeigen. Bei nicht erreichbarer API erscheint eine Fehlermeldung mit der Schaltfläche **Try again**. Der Live-Test in der Kurs-VM steht noch aus.
+- **Tests:** `npm test` prüft den GET-Request sowie Lade-, Daten-, Leer- und Fehlerzustände und das erneute Laden. Bei der automatisierten Prüfung waren alle 21 Tests erfolgreich; `npm run build` war ebenfalls erfolgreich. Die neuen Kundendaten werden ausschliesslich über die bestehende API gelesen.
+- **Barrierefreiheit:** Semantische Überschriften und Listen, benannte Datenfelder, Status-/Fehlermeldungen, gemeinsame Kontrastfarben und eine native Schaltfläche. Die manuelle Prüfung der Seite in Firefox (alle Probleme) und mit der Tastatur in der Kurs-VM ist noch durchzuführen.
 
 ## Why the store calls `/api`
 
