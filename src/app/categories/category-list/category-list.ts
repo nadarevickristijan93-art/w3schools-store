@@ -1,9 +1,16 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { rxResource } from '@angular/core/rxjs-interop';
+import { CategoryService } from '../category-service';
 
 @Component({
-  imports: [],
   selector: 'app-category-list',
-  styleUrl: './category-list.css',
   templateUrl: './category-list.html',
+  styleUrl: './category-list.css',
 })
-export class CategoryList {}
+export class CategoryList {
+  private readonly categoryService = inject(CategoryService);
+
+  protected readonly categories = rxResource({
+    stream: () => this.categoryService.getCategories(),
+  });
+}

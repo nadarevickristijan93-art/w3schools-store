@@ -1,1 +1,23 @@
-<h1>Kategorien</h1>
+<header class="page-header">
+    <h1>Kategorien</h1>
+  </header>
+  
+  @if (categories.isLoading()) {
+    <p class="message" role="status">Kategorien werden geladen …</p>
+  } @else if (categories.error()) {
+    <div class="message message-error" role="alert">
+      <p>Die Kategorien konnten nicht geladen werden. Prüfe, ob die REST-API läuft.</p>
+      <button type="button" (click)="categories.reload()">Erneut versuchen</button>
+    </div>
+  } @else {
+    <ul class="card-grid">
+      @for (category of categories.value(); track category.CategoryID) {
+        <li class="card">
+          <h2>{{ category.CategoryName }}</h2>
+          <p>{{ category.Description }}</p>
+        </li>
+      } @empty {
+        <li>Es gibt noch keine Kategorien.</li>
+      }
+    </ul>
+  }
